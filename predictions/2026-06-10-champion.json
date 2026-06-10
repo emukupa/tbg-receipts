@@ -1,0 +1,12 @@
+{
+  "id": "2026-06-10-champion",
+  "claim": "Spain win the 2026 World Cup.",
+  "subject": "ES",
+  "market": "champion",
+  "confidence": 0.31,
+  "lockedAt": "2026-06-10T20:34:05Z",
+  "sourceCommit": "d43c15b",
+  "outcome": "pending",
+  "resolvedAt": null,
+  "note": ""
+}
