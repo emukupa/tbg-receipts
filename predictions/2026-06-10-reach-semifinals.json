@@ -1,0 +1,12 @@
+{
+  "id": "2026-06-10-reach-semifinals",
+  "claim": "Portugal do not reach the 2026 World Cup semi-finals if Cristiano Ronaldo starts more than three group-stage matches.",
+  "subject": "PT",
+  "market": "reach-semifinals",
+  "confidence": 0.78,
+  "lockedAt": "2026-06-10T20:34:05Z",
+  "sourceCommit": "d43c15b",
+  "outcome": "pending",
+  "resolvedAt": null,
+  "note": ""
+}
